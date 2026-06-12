@@ -1,7 +1,3 @@
 # Claudio
 
-Claudio, IVICUO's AI brain.
-
-A three-layer system for IVICUERs: a React chat app on GitHub Pages, a Cloudflare Worker proxying Anthropic and tool APIs, and a Claude Code environment with shared MCP connections and scheduled GitHub Actions agents.
-
-See `docs/architecture.md` for the full picture, `docs/onboarding.md` to get started in under five minutes.
+Claudio is IVICUO's Claude Code context repo, the team's shared home base for who we are and how we work. It is read automatically by every chat session and every routine, so the context, voice, and working rules live here rather than being repeated each time. See `CLAUDE.md` for the context itself and `skills/` for reusable skills.
