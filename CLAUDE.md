@@ -8,7 +8,16 @@ IVICUO is a RevOps and GTM Engineering consultancy based in Madrid. We are 14 pe
 
 ## What this repo is
 
-Claudio is a lightweight context repo. It holds no application, no frontend, no worker. It exists so that anyone running a Claude Code session, and any automated routine, starts from the same understanding of IVICUO's context, voice, and working rules. Skills live in `skills/`.
+Claudio is a lightweight context repo. It holds no application, no frontend, no worker, and no deploys. It exists so that anyone running a Claude Code session, and any automated routine, starts from the same understanding of IVICUO's context, voice, and working rules.
+
+This repo is context and internal automation only. We never use Claude Code to deploy or push anything into client systems.
+
+## Repository structure
+
+- `CLAUDE.md`: this file, IVICUO wide context and conventions, loaded every session.
+- `internal/`: one markdown file per internal IVICUO project, holding stable facts. Live status lives in Notion and should be pulled through the Notion connector at session time, not duplicated here.
+- `skills/`: reusable Claude Code skills, like the client digest starter.
+- `README.md`: a short description of the repo.
 
 ## Core tools
 
